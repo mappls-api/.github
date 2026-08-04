@@ -69,12 +69,7 @@ Browse our guides and examples by product area.
 
 ## Getting Access
 
-Before using our SDKs or API in your solution, please ensure that the related access is enabled in the [Mappls API Console](https://apis.mappls.com/console). 
-
-Mappls SDKs & APIs follow OAuth2 based security.
-Access Tokens can be generated using Token Generation API.
-To know more on how to create your access tokens, please use our authorization API URL. More details available [here](https://developer.mappls.com/mapping/tokenGeneration).<br>
-The access token is valid by default for 24 hours from the time of generation. This can be configured by you in the API console.
+Before using the API in your solution, please ensure that the related access is enabled in the [Mappls Console](https://auth.mappls.com/console/), within your app—be it for Mobile, Web, or Cloud integration. 
 
 ## Our many happy customers
 
